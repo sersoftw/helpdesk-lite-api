@@ -1,0 +1,46 @@
+### Listar todos los tickets
+GET http://localhost:8080/api/tickets
+
+### Filtrar por estado
+GET http://localhost:8080/api/tickets?estado=ABIERTO
+
+### Buscar por ID
+GET http://localhost:8080/api/tickets/1
+
+### Crear ticket
+POST http://localhost:8080/api/tickets
+Content-Type: application/json
+
+{
+  "titulo": "Error en la pantalla de login",
+  "descripcion": "El usuario introduce credenciales correctas pero recibe un error 500.",
+  "prioridad": "ALTA",
+  "responsable": "Soporte Nivel 1"
+}
+
+### Cambiar estado
+PATCH http://localhost:8080/api/tickets/1/estado
+Content-Type: application/json
+
+{
+  "estado": "EN_PROCESO"
+}
+
+### Cambiar prioridad
+PATCH http://localhost:8080/api/tickets/1/prioridad
+Content-Type: application/json
+
+{
+  "prioridad": "MEDIA"
+}
+
+### Asignar responsable
+PATCH http://localhost:8080/api/tickets/1/responsable
+Content-Type: application/json
+
+{
+  "responsable": "Equipo Backend"
+}
+
+### Eliminar ticket
+DELETE http://localhost:8080/api/tickets/1
