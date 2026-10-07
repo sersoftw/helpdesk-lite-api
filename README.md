@@ -1,8 +1,7 @@
 # HelpDesk Lite API
 
-API REST para la gestion de incidencias tecnicas en un entorno empresarial.
-
-Este proyecto esta pensado para portfolio junior DAM, especialmente para candidaturas de Java Junior, Backend Junior, QA Tester Junior, soporte de aplicaciones, SQL y desarrollo de APIs.
+API REST de práctica para gestionar incidencias técnicas, desarrollada con Java y Spring Boot.
+Permite crear tickets, asignar responsables y actualizar su estado y prioridad. El proyecto utiliza persistencia con JPA, validación de peticiones y pruebas unitarias de la capa de servicio.
 
 ---
 
@@ -88,7 +87,7 @@ flowchart LR
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/helpdesk-lite-api.git
+git clone https://github.com/sersoftw/helpdesk-lite-api.git
 cd helpdesk-lite-api
 ```
 
@@ -155,42 +154,16 @@ Pruebas incluidas:
 
 ---
 
-## Capturas recomendadas para GitHub
+## Alcance y limitaciones
 
-Guarda las capturas dentro de:
+Proyecto académico/personal para practicar desarrollo backend.
 
-```text
-docs/screenshots/
-```
-
-Capturas recomendadas:
-
-1. Proyecto abierto en Eclipse o IntelliJ.
-2. Swagger UI mostrando los endpoints.
-3. Peticion POST creando un ticket.
-4. Peticion GET listando tickets.
-5. Consola H2 mostrando la tabla `TICKETS`.
-
-Ejemplo para insertar capturas en este README:
-
-```md
-![Swagger UI](docs/screenshots/swagger-ui.png)
-![Crear ticket](docs/screenshots/post-ticket.png)
-![Listado de tickets](docs/screenshots/get-tickets.png)
-```
-
----
-
-## Texto para incluir en el portfolio
-
-**HelpDesk Lite API** es una API REST desarrollada con Java y Spring Boot para gestionar incidencias tecnicas en un entorno empresarial. El proyecto aplica arquitectura por capas, persistencia con JPA, validaciones, gestion centralizada de errores, documentacion Swagger y pruebas unitarias basicas.
-
----
-
-## Texto para CV o InfoJobs
-
-Desarrollo de una API REST en Java Spring Boot para gestion de incidencias IT, aplicando arquitectura por capas, persistencia con JPA, validaciones, documentacion Swagger y pruebas unitarias con JUnit y Mockito.
-
+- No incorpora autenticación ni permisos por usuario.
+- La configuración predeterminada utiliza H2 en memoria.
+- Incluye pruebas unitarias básicas del servicio; no cubren todos
+  los escenarios ni sustituyen a pruebas de integración.
+- No está preparado para utilizarse en producción.
+  
 ---
 
 ## Posibles mejoras futuras
